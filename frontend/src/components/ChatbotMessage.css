@@ -1,0 +1,68 @@
+/* Chatbot Message Bubbles */
+.message {
+  display: flex;
+  margin-bottom: 8px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bot-message {
+  justify-content: flex-start;
+}
+
+.user-message {
+  justify-content: flex-end;
+}
+
+.message-bubble {
+  max-width: 85%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  word-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bot-message .message-bubble {
+  background: #e0e7ff;
+  border-radius: 12px 12px 12px 4px;
+  color: #333;
+}
+
+.user-message .message-bubble {
+  background: #667eea;
+  border-radius: 12px 12px 4px 12px;
+  color: white;
+}
+
+.message-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.message-time {
+  font-size: 11px;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.bot-message .message-time {
+  color: #666;
+}
+
+.user-message .message-time {
+  color: rgba(255, 255, 255, 0.8);
+}

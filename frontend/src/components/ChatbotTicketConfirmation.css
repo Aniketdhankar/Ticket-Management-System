@@ -1,0 +1,97 @@
+/* Ticket Confirmation */
+.ticket-confirmation {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.confirmation-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.success-icon {
+  font-size: 32px;
+  animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.confirmation-header h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #28a745;
+}
+
+.ticket-details {
+  background: #f0f7f0;
+  border: 1px solid #c3e6c3;
+  border-radius: 4px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.detail-value {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.confirmation-message {
+  padding: 8px;
+  background: #e8f4f8;
+  border-left: 2px solid #17a2b8;
+  border-radius: 2px;
+}
+
+.confirmation-message p {
+  margin: 0;
+  font-size: 12px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.confirmation-button {
+  display: flex;
+  gap: 8px;
+}
+
+.confirmation-button .btn-primary {
+  flex: 1;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.confirmation-button .btn-primary:hover {
+  background: #764ba2;
+}

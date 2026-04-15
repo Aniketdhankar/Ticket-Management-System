@@ -1,0 +1,63 @@
+/* Category Picker */
+.category-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.picker-label {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.category-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.btn-category {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn-category:hover {
+  background: #f0f0f0;
+  border-color: #667eea;
+}
+
+.btn-category:active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.category-name {
+  font-weight: 600;
+}
+
+.category-desc {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.no-categories {
+  text-align: center;
+  color: #999;
+  padding: 10px;
+  font-size: 13px;
+  margin: 0;
+}
